@@ -1,0 +1,45 @@
+{
+  "reported_issue": "The actual on-site locations of the electrical boxes and equipment under the stairs do not match the current drawings. Please have the engineer conduct a site measure, verify the as-built dimensions and clearances, and update the drawings accordingly. Photos attached for reference.",
+  "cases": [
+    {
+      "name": "1. Initial report: P1 site photo and P2 plan supplied",
+      "evidence": {
+        "same_area_confirmed": false,
+        "current_drawing_confirmed": false,
+        "site_measure_record": null,
+        "clearance_review_record": null
+      },
+      "teaching_note": "The supplied note reports a mismatch. The program has not detected or measured one; confirmations and records are still missing."
+    },
+    {
+      "name": "2. Partial packet: site-measure reference supplied",
+      "evidence": {
+        "same_area_confirmed": true,
+        "current_drawing_confirmed": true,
+        "site_measure_record": "SIMULATED-SURVEY-01",
+        "clearance_review_record": null
+      },
+      "teaching_note": "One reference is present, but a clearance-review reference is still required. These are invented record identifiers, not actual survey documents."
+    },
+    {
+      "name": "3. Complete packet: ready for the engineer to review",
+      "evidence": {
+        "same_area_confirmed": true,
+        "current_drawing_confirmed": true,
+        "site_measure_record": "SIMULATED-SURVEY-01",
+        "clearance_review_record": "SIMULATED-CLEARANCE-01"
+      },
+      "teaching_note": "All required declarations and references are supplied. Their contents and the proposed drawing changes still need human review."
+    },
+    {
+      "name": "4. Known limitation: the listed survey belongs to another staircase",
+      "evidence": {
+        "same_area_confirmed": true,
+        "current_drawing_confirmed": true,
+        "site_measure_record": "SIMULATED-SURVEY-02",
+        "clearance_review_record": "SIMULATED-CLEARANCE-01"
+      },
+      "teaching_note": "This invented scenario assumes the declaration is wrong and the survey concerns another staircase. Checking that a reference is present cannot reveal that mistake. READY is not a safety approval."
+    }
+  ]
+}
