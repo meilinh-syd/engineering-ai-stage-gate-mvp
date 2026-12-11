@@ -1,6 +1,6 @@
 # Under-Stair Review Demo
 
-I made this small project practise Python using a familiar engineering problem: electrical boxes and equipment under stairs may be installed in different positions from those shown on a drawing.
+I made this small project to practise Python using a familiar engineering problem: electrical boxes and equipment under stairs may be installed in different positions from those shown on a drawing.
 
 The program reads made-up records, checks what information has been provided, and prints a draft request for engineer review.
 
